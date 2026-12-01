@@ -1,21 +1,20 @@
 {
-    "name": "mp-plugintest",
-    "owner": {
-      "name": "gnxcode",
-      "email": "genixxavier@gmail.com",
-      "url": "https://github.com/genixxavier/mp-plugintest.git"
-    },
-    "metadata": {
+  "name": "mp-plugintest",
+  "owner": {
+    "name": "gnxcode",
+    "email": "genixxavier@gmail.com",
+    "url": "https://github.com/genixxavier/mp-plugintest.git"
+  },
+  "metadata": {
+    "description": "A test plugin for the Marketplace",
+    "version": "0.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mp-plugintest",
+      "version": "0.0.1",
       "description": "A test plugin for the Marketplace",
-      "version": "0.0.0"
-    },
-    "plugins": [
-      {
-        "name": "mp-plugintest",
-        "version": "0.0.1",
-        "description": "A test plugin for the Marketplace",
-        "source": "./plugins/mp-plugintest"
-      }
-    ]
-  }
-  
+      "source": "./plugins/mp-plugintest"
+    }
+  ]
+}
