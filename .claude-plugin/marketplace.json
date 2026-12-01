@@ -1,0 +1,14 @@
+{
+    "name": "mp-plugintest",
+    "owner": {
+      "name": "gnxcode",
+      "email": "genixxavier@gmail.com",
+      "url": "https://github.com/genixxavier/mp-plugintest.git"
+    },
+    "metadata": {
+      "description": "A test plugin for the Marketplace",
+      "version": "0.0.0"
+    },
+    "plugins": []
+  }
+  
