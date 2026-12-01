@@ -13,7 +13,8 @@
       {
         "name": "mp-plugintest",
         "version": "0.0.0",
-        "description": "A test plugin for the Marketplace"
+        "description": "A test plugin for the Marketplace",
+        "source": "./plugins/mp-plugintest.git"
       }
     ]
   }
