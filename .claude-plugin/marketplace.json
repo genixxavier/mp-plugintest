@@ -9,6 +9,12 @@
       "description": "A test plugin for the Marketplace",
       "version": "0.0.0"
     },
-    "plugins": []
+    "plugins": [
+      {
+        "name": "mp-plugintest",
+        "version": "0.0.0",
+        "description": "A test plugin for the Marketplace"
+      }
+    ]
   }
   
