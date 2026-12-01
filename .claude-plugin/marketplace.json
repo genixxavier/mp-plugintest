@@ -14,7 +14,7 @@
         "name": "mp-plugintest",
         "version": "0.0.0",
         "description": "A test plugin for the Marketplace",
-        "source": "./plugins/mp-plugintest.git"
+        "source": "./plugins/mp-plugintest"
       }
     ]
   }
